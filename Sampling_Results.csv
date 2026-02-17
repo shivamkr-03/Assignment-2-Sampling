@@ -1,0 +1,6 @@
+,Original Data,Sampling1_RandomUnder,Sampling2_RandomOver,Sampling3_SMOTE,Sampling4_SMOTETomek,Sampling5_NearMiss
+M1_LogisticRegression,0.9828,62.5,92.67,93.1,93.1,75.86
+M2_DecisionTree,0.9828,83.19,95.26,95.69,95.26,48.28
+M3_RandomForest,0.9871,45.69,98.71,98.71,98.71,50.0
+M4_KNN,0.9871,60.78,97.84,70.26,68.53,19.4
+M5_SVM,0.9871,65.52,71.55,50.0,46.55,40.09
